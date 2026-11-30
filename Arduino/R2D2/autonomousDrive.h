@@ -5,11 +5,9 @@
 #include <stdint.h>
 #include <Arduino.h>
 #include <NewPing.h> //ultrasonic reading library 
-
+#include "pinConfig.h"
 
 #define MAX_DISTANCE 20
-
-void initAutoDrive(uint8_t triggerPin, uint8_t echoPin);
 
 uint16_t checkDistance();
 
