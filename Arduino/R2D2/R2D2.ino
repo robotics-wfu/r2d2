@@ -1,4 +1,3 @@
-#include <NewPing.h> //ultrasonic reading library 
 #include "motorMethods.h"
 #include "autonomousDrive.h"
 
@@ -11,6 +10,9 @@
 #define PIN_MOTOR_1_CONTROL_1 26
 #define PIN_MOTOR_1_CONTROL_2 27
 #define PIN_MOTOR_1_PWM 14
+
+#define TRIGGER_PIN 0
+#define ECHO_PIN 0
 
 //these are an abstraction for the esp32 pins that control the motors
 struct Motor motors[2];
