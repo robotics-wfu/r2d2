@@ -12,7 +12,7 @@
 #define PIN_MOTOR_1_CONTROL_2 27
 #define PIN_MOTOR_1_PWM 14
 
-#define TRIGGER_PIN 0
-#define ECHO_PIN 0
+#define TRIGGER_PIN 21
+#define ECHO_PIN 23
 
 #endif
